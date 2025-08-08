@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: If you use this code, please cite it as below.
+title: LiDAR 3D Point Cloud Classification: Supervised and Unsupervised Learning
+authors:
+  - family-names: Asadi
+    given-names: Kosar
+license: MIT
+version: 1.0.0
+date-released: 2025-08-08
+type: software

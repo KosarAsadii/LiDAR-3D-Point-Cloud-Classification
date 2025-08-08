@@ -1,0 +1,27 @@
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data / outputs
+Data/*
+!Data/.gitkeep
+*.las
+*.laz
+*.zip
+*.png
+
+# IDE
+.vscode/
+.idea/
